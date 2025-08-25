@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+
+header{
+    padding: 20px;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+button{
+    font-size: 1.15rem;
+     border-radius: 10px;
+     background-color: black;
+     color: white;
+}
+
+#learn{
+    height: 50px;
+    width: 120px;
+}
+
+#cv{
+    height: 40px;
+    width: 150px;
+   
+}
+
+#link1{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+li{
+    list-style-type: none;
+    font-size: 1.15rem;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+}
+
+.container{
+    margin: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#text1{
+     font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+    font-size: 3rem;
+    padding: 10px;
+    line-height: 5rem;
+    justify-content: center;
+    text-align: center;
+    padding-top: 60px;
+}
+
+#color1{
+    color: orangered;
+}
+
+.items{
+    width: 50vw;
+}
+
+#about{
+     font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-size: 1.55rem;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    padding-top: 60px;
+    color: orangered;
+}
+
+#text2{
+    font-size: 1.15rem;
+    line-height: 1.85rem;
+}
+
+#section2{
+    margin-top: 180px;
+    margin-bottom: 150px;
+}
+
+#project{
+     font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-size: 2.15rem;
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    color: orangered;
+}
+
+.projects{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.project-pic{
+    background-color: white;
+    margin: 0 auto;
+    box-shadow: 10px 10px 10px rgba(203, 202, 202, 0.642);
+}
