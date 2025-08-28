@@ -11,12 +11,19 @@
     <button id="cv">Download CV</button>
         <nav>
             <ul id="link1">
-                <li><a href="#">About</a></li>
-                <li><a href="#">Project</a></li>
-                <li><a href="#">Contacts</a></li>
+                <li><a onclick="scrollToSection('section2')">About</a></li>
+                <li><a onclick="scrollToSection('project2')">Project</a></li>
+                <li><a onclick="scrollToSection('contacts')">Contacts</a></li>
             </ul>
         </nav>
    </header> 
+
+   <script>
+  function scrollToSection(sectionId) {
+    const element = document.getElementById(sectionId);
+    element.scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
 
    <main>
     <section class="container">
@@ -26,13 +33,13 @@
         </div>
 
         <div class="items">
-            <img src="assets/images/hero.f50e213d_Fme8W.png" alt="picture">
+            <img id="img" src="assets/images/hero.f50e213d_Fme8W.png" alt="picture">
         </div>
     </section>
 
     <section class="container" id="section2">
         <div class="items" id="about">
-            <h1>About Me</h1>
+            <h1 id="me">About Me</h1>
         </div>
 
         <div class="items" id="text2">
@@ -40,20 +47,47 @@
         </div>
     </section>
 
-    <section>
+    
+        <section id="project2">
         <h1 id="project">Projects</h1>
         <div class="projects">
-            <div class="project-pic">
-            <img src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="350px">
-            </div>
-            <div class="project-pic">
-            <img src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="350px">
-            </div>
-            <div class="project-pic">
-            <img src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="350px">
-            </div>
+            <a href="https://github.com/veranikabarel?tab=repositories"> <div class="project-pic">
+            <img  src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="100%">
+              <h2><span id="color1">Project Title</span></h2>
+              <p>Project Description</p>
+              <p>#React    #CSS    #Typescript</p>
+            </div></a>
+            <a href="https://github.com/veranikabarel?tab=repositories"><div class="project-pic">
+            <img src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="100%">
+             <h2><span id="color1">Project Title</span></h2>
+              <p>Project Description</p>
+              <p>#React    #CSS    #Typescript</p>
+            </div></a>
+            <a href="https://github.com/veranikabarel?tab=repositories"><div class="project-pic">
+            <img src="assets/images/project.d2edbfe1_ZuohRd.png" alt="project-pic" width="100%">
+             <h2><span id="color1">Project Title</span></h2>
+              <p>Project Description</p>
+              <p>#React    #CSS    #Typescript</p>
+            </div></a>
+        </div>
+        </section>
+        <section id="contacts">
+        <a href="https://github.com/"><p id="last-text">View full private projects archives</p></a>
+        
+        <div id="greet-container">
+        <button id="greet">Say hello!</button>
+        </div>
+       
+           <nav id="iconlinks">
+            <a href="https://github.com/"><img class="img" src="assets/images/25231.png" alt="Github" width="40px" height="40px"></a>
+            <a href="https://www.linkedin.com/"><img class="img"src="assets/images/3536569.png" alt="LinkedIn" width="40px" height="40px"></a>
+            <a href="https://x.com/"><img class="img" src="assets/images/5968830.png" alt="X" width="40px" height="40px"></a>
+           </nav>
         </div>
     </section>
    </main>
+   <footer>
+    <p>Copyright&copy; 2023.All rights reserved.Made by <a href="https://github.com/veranikabarel"><span id="color1">Veranika Kasparevych</span></a>. Assets designed by <a href="https://astro-fe-portfolio.netlify.app/www.freepik.com"><span id="color1">Freepik</span></a></p>
+   </footer>
 </body>
 </html>
